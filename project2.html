@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <h1 id="result"></h1>   
+  <h1 id="calculation"></h1>
+  <h1 id="dynamic"></h1>
+    <script>
+function codingal(){
+    var text = "Welcome to codingal"
+    document.getElementById("result").innerHTML= text
+}
+codingal()
+
+function calculation(){
+    var x = 10
+    var y = 20
+    var answer= 10*20
+    document.getElementById("calculation").innerHTML= "The calculation result is :" + answer
+    
+}
+calculation()
+function multiply(num1,num2){
+    var result = num1*num2
+    var text = "The multiplication result is:"
+    document.getElementById("dynamic").innerHTML= text + result
+}
+multiply(100,200)
+
+    </script>
+</body>
+</html>
